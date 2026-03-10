@@ -1,0 +1,17 @@
+{
+  "name": "yussxy-tiktok-downloader",
+  "version": "1.0.0",
+  "description": "TikTok downloader terminal by YussXy",
+  "main": "download.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node download.js"
+  },
+  "author": "YussXy",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "chalk": "^4.1.2"
+
+  }
+}
